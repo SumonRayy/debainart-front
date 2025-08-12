@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://debainart.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Allow all search engines to access CSS and JS files
+Allow: /styles.css
+Allow: /script.js
+Allow: /assets/
+
+# Block access to sensitive files (if any)
+Disallow: /private/
+Disallow: /.git/
